@@ -1,0 +1,9 @@
+# course documents (kept local)
+*.docx
+*.pptx
+*.pdf
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+.playwright-mcp/
